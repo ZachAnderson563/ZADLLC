@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zach Anderson Detailing LLC – Showroom Details • Ceramic Coatings • Paint Correction</title>
+  <meta name="description" content="Premium auto & motorcycle detailing in Davenport, IA. Showroom Detail, ceramic coating, paint correction, interior & exterior services." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <meta property="og:title" content="Zach Anderson Detailing LLC" />
+  <meta property="og:description" content="Premium detailing in Davenport, IA • Showroom Detail • Ceramic Coating • Paint Correction" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zachandersondetailingllc.tiiny.site" />
+  <style>
+    :root{
+      --bg:#0b0b10;           /* deep charcoal */
+      --card:#13131a;         /* dark card */
+      --text:#f7f7fb;         /* near-white */
+      --muted:#b8b8c7;        /* soft gray */
+      --brand:#7c3aed;        /* purple accent */
+      --brand-2:#9a6cff;      /* lighter purple */
+      --ok:#16a34a;           /* green */
+      --warn:#f59e0b;         /* amber */
+      --shadow: 0 10px 30px rgba(124,58,237,.25);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:
+      radial-gradient(1200px 700px at 100% 0, rgba(124,58,237,.08), transparent 60%),
+      radial-gradient(900px 600px at 0 100%, rgba(154,108,255,.08), transparent 55%), var(--bg);
+      color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:white;border:none;padding:14px 18px;border-radius:14px;font-weight:700;box-shadow:var(--shadow);transition:transform .08s ease, box-shadow .2s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,.12);box-shadow:none}
+    .chip{display:inline-flex;gap:.5rem;align-items:center;background:rgba(124,58,237,.14);color:#e9ddff;padding:6px 10px;border-radius:999px;border:1px solid rgba(124,58,237,.3);font-weight:600}
+    header{position:sticky;top:0;backdrop-filter:saturate(140%) blur(10px);background:rgba(11,11,16,.6);border-bottom:1px solid rgba(255,255,255,.06);z-index:50}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:.8rem}
+    .brand-logo{width:42px;height:42px;border-radius:10px;background:radial-gradient(100% 100% at 0% 0%,#2a1348 0,#170a2a 70%);display:grid;place-items:center;border:1px solid rgba(255,255,255,.08)}
+    .brand-logo span{font-weight:900;color:#bda6ff}
+    .brand h1{font-size:1.02rem;margin:0;letter-spacing:.2px}
+    .nav-links{display:flex;gap:20px;align-items:center}
+    .nav-links a{opacity:.9}
+    .mobile-toggle{display:none}
+
+    /* hero */
+    .hero{padding:64px 0 36px}
+    .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .hero .intro{padding:28px}
+    .hero h2{font-size:2.4rem;margin:.2rem 0 .6rem;line-height:1.15}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+
+    .statbar{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .stat{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:12px 14px;text-align:center}
+    .stat .big{font-size:1.4rem;font-weight:800}
+    .stat .label{color:var(--muted);font-size:.9rem}
+
+    section{padding:52px 0}
+    section h3{font-size:1.6rem;margin:0 0 12px}
+    section p.lead{color:var(--muted);margin:0 0 22px}
+
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{padding:18px;border:1px solid rgba(255,255,255,.08);border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.02));}
+    .service h4{margin:.2rem 0 .4rem}
+    .service p{color:var(--muted);margin:0}
+
+    .price{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .price .plan{padding:18px;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.02))}
+    .plan .title{display:flex;align-items:center;justify-content:space-between}
+    .plan ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}
+
+    .reviews{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+    .quote{padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.02));}
+    .quote p{margin:0}
+
+    .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    .card h4{margin:.2rem 0 .6rem}
+    .list{list-style:none;padding:0;margin:0;display:grid;gap:10px;color:var(--muted)}
+    .list li{display:flex;align-items:center;gap:10px}
+
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width: 960px){
+      .hero .wrap{grid-template-columns:1fr}
+      .service-grid{grid-template-columns:1fr 1fr}
+      .reviews{grid-template-columns:1fr 1fr}
+      .price{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      .nav-links{display:none}
+      .mobile-toggle{display:inline-flex}
+    }
+    @media (max-width:600px){
+      .service-grid{grid-template-columns:1fr}
+      .reviews{grid-template-columns:1fr}
+      .btn{width:100%;justify-content:center}
+    }
+  </style>
+  <!-- plausible analytics (leave one copy) -->
+  <script defer data-domain="zachandersondetailingllc.tiiny.site" src="https://analytics.tiiny.site/js/plausible.js"></script>
+  <!-- tiiny host ad (required on free plan) -->
+  <script src="https://tiiny.host/ad-script.js" type="text/javascript"></script>
+</head>
+<body>
+  <!-- tiiny.host banner (kept) -->
+  <div style="position: fixed; bottom: 0; width: 100%; height: 55px; z-index: 9999">
+    <a href="https://tiiny.host?ref=free-site" rel="noopener noreferrer">
+      <div style="padding: 10px; height:55px; text-align:center; background: linear-gradient(141deg, #dc89e8 0%, #9040cc 100%)">
+        <img style="height:35px; width:auto" src="https://tiiny.host/assets/img/ad.png" alt="tiiny.host" />
+      </div>
+    </a>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <a href="#top" class="brand">
+          <div class="brand-logo" aria-hidden="true"><span>ZA</span></div>
+          <h1>Zach Anderson Detailing LLC</h1>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#location">Location</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="btn mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <main id="top" class="hero">
+    <div class="container">
+      <div class="wrap">
+        <div class="intro card">
+          <span class="chip">Home of the <strong>Showroom Detail</strong></span>
+          <h2>Detailing done right — cars, trucks, bikes, boats, & more.</h2>
+          <p><strong>At Zach Anderson Detailing LLC, we deliver premium interior and exterior detailing from our shop inside Messenger Motorworks in Davenport, IA. We specialize in paint correction and ceramic coatings, with easy pickup and delivery to save you time. Our team is known for clear communication, careful workmanship, and results that look truly polished.</strong></p>
+          <div class="hero-cta">
+            <a class="btn" href="tel:+15632712695">📞 Call 563‑271‑2695</a>
+            <a class="btn secondary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/place/Zach+Anderson+Detailing+LLC/@41.5592208,-90.5516726,17z/data=!3m1!4b1!4m6!3m5!1s0x87e3b5b1d9ede55f:0xb4492c64de6bc3b1!8m2!3d41.5592208!4d-90.5516726!16s%2Fg%2F11md3b2nby?entry=ttu">📍 Directions</a>
+            <a class="btn secondary" id="reviewBtn" target="_blank" rel="noopener noreferrer" href="https://g.page/r/CbHDa95kLEm0EBM/review">⭐ Leave a Review</a>
+          </div>
+          <div class="statbar">
+            <div class="stat"><div class="big">8–10 hrs</div><div class="label">Typical Full Showroom detail</div></div>
+            <div class="stat"><div class="big">100%</div><div class="label">Satisfaction focus</div></div>
+            <div class="stat"><div class="big">★★★★★</div><div class="label">Customer rated</div></div>
+          </div>
+        </div>
+        <!-- optional image / hero visual placeholder -->
+        <div aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <!-- ===== Services ===== -->
+    <section id="services">
+      <div class="container">
+        <h3>Services</h3>
+        <p class="lead">From quick refreshes to full transformations, we’ve got you covered.</p>
+        <div class="service-grid">
+          <div class="service">
+            <h4>Showroom Detail</h4>
+            <p>Interior deep clean, exterior decon & hand finish, wheels/tires, glass, and engine bay. Our signature top‑to‑bottom package.</p>
+          </div>
+          <div class="service">
+            <h4>Ceramic / Graphene Coating</h4>
+            <p>Durable protection with slick gloss and easy maintenance. Ask about packages for cars, trucks, and bikes.</p>
+          </div>
+          <div class="service">
+            <h4>Paint Correction</h4>
+            <p>Removes swirls, haze, and light defects to restore clarity and depth before protection.</p>
+          </div>
+          <div class="service">
+            <h4>Interior Refresh</h4>
+            <p>Hot water extraction, steam, stain treatment, leather/vinyl clean & condition, and odor neutralization.</p>
+          </div>
+          <div class="service">
+            <h4>Exterior Care</h4>
+            <p>Foam wash, iron/tar decon, hand wax or sealant, trim revive, 7‑step tire clean and dress.</p>
+          </div>
+          <div class="service">
+            <h4>Motorcycle & Marine</h4>
+            <p>Full bike details and coatings, boat & pontoon interior/exterior details and seasonal prep.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Pricing ===== -->
+    <section id="pricing">
+      <div class="container">
+        <h3>Pricing</h3>
+        <p class="lead">Transparent, fair, and based on size & condition. Ask for an exact quote.</p>
+        <div class="price">
+          <div class="plan">
+            <div class="title"><strong>Showroom Detail</strong> <span class="chip">Most Popular</span></div>
+            <ul>
+              <li>Car — <strong>$350</strong></li>
+              <li>Midsize Truck / SUV — <strong>$400</strong></li>
+              <li>Large SUV / Truck / Van — <strong>$450</strong></li>
+              <li><strong>★★★ GIFT CERTIFICATES AVAILABLE ★★★</strong></li>
+              <li><strong>★★★ Veterans get a 10% Discount ★★★</strong></li>
+            </ul>
+          </div>
+          <div class="plan">
+            <div class="title"><strong>BUILD YOUR OWN DETAIL</strong> <span class="chip">Customize It</span></div>
+            <ul>
+              <li>7‑Step Tire Cleaning — <strong>$20 / tire</strong></li>
+              <li>Hand Wax — <strong>$75–$100</strong></li>
+              <li>Leather Treatment — <strong>$70–$80</strong></li>
+              <li>Engine Bay — <strong>$75–$100</strong></li>
+              <li>Excessive pet hair / stains / bugs — <strong>Inquire</strong></li>
+              <li>Quick wash, vacuum, wipe down, and windows — <strong>$60–$100</strong></li>
+              <li>and more...</li>
+            </ul>
+          </div>
+        </div>
+        <div style="margin-top:14px">
+          <a class="btn" href="#contact">Book or Request Quote</a>
+          <button class="btn secondary" id="morePrices" type="button">BUILD YOUR OWN DETAIL</button>
+        </div>
+        <div id="fullPrices" class="card" style="display:none;margin-top:14px;padding:14px">
+          <p class="lead" style="margin:0 0 8px">BUILD YOUR OWN DETAIL</p>
+          <div style="overflow:auto">
+            <table style="width:100%;border-collapse:collapse">
+              <thead>
+                <tr style="text-align:left;border-bottom:1px solid rgba(255,255,255,.1)">
+                  <th style="padding:8px 6px">Service</th>
+                  <th style="padding:8px 6px">Car</th>
+                  <th style="padding:8px 6px">Midsize Truck/SUV</th>
+                  <th style="padding:8px 6px">Large SUV/Truck/Van</th>
+                </tr>
+              </thead>
+              <tbody style="color:var(--muted)">
+                <tr><td style="padding:8px 6px">Quick Wash, Vacuum, Inside Wipe Down, Windows</td><td>$60</td><td>$75</td><td>$100</td></tr>
+                <tr><td style="padding:8px 6px">7 Step Tire Cleaning (per tire)</td><td>$20</td><td>$20</td><td>$20</td></tr>
+                <tr><td style="padding:8px 6px">Vinyl/Rubber/Plastic Inside Protection (clean & shine)</td><td>$60</td><td>$70</td><td>$80</td></tr>
+                <tr><td style="padding:8px 6px">Ceramic Foam Outside Wash</td><td>$35</td><td>$40</td><td>$50</td></tr>
+                <tr><td style="padding:8px 6px">Hand Wax</td><td>$75</td><td>$85</td><td>$100</td></tr>
+                <tr><td style="padding:8px 6px">Leather Treatment</td><td>$70</td><td>$70</td><td>$80 (3rd row +$20)</td></tr>
+                <tr><td style="padding:8px 6px">Floor Mats (per mat)</td><td colspan="3">$15 each (min $60)</td></tr>
+                <tr><td style="padding:8px 6px">Clean Engine</td><td>$75</td><td>$75</td><td>$100</td></tr>
+                <tr><td style="padding:8px 6px">Excessive Dog Hair / Trash / Stains / Bug Removal</td><td colspan="3">Inquire Within</td></tr>
+                <tr><td style="padding:8px 6px">Lines in the Carpet</td><td colspan="3">Inquire Within</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Reviews ===== -->
+    <section id="reviews">
+      <div class="container">
+        <h3>Reviews</h3>
+        <p class="lead">We’re proud of the shine and the smiles. Share your experience!</p>
+        <div class="reviews">
+          <div class="quote"><p>“This was a FIVE STAR CLEANING. Zach has the touch! My 2019 Beetle...” – <strong>Johnna J.</strong></p></div>
+          <div class="quote"><p>“My husband and I both decided to get our cars detailed here. The work they did...” – <strong>Noelle S.</strong></p></div>
+          <div class="quote"><p>“Susan was great! Her & Zach were both pleasant and provided great customer service.” – <strong>Ciara E.</strong></p></div>
+        </div>
+        <div style="margin-top:14px">
+          <a class="btn" target="_blank" rel="noopener noreferrer" href="https://g.page/r/CbHDa95kLEm0EBM/review">Write a Google Review</a>
+          <a class="btn secondary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/place/Zach+Anderson+Detailing+LLC/@41.5592208,-90.5516726,17z/data=!3m1!4b1!4m6!3m5!1s0x87e3b5b1d9ede55f:0xb4492c64de6bc3b1!8m2!3d41.5592208!4d-90.5516726!16s%2Fg%2F11md3b2nby?entry=ttu">Open in Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Location & Hours ===== -->
+    <section id="location">
+      <div class="container">
+        <h3>Location & Hours</h3>
+        <p class="lead">Inside Messenger Motorworks, 3808 Eastern Avenue, Davenport, Iowa.</p>
+        <div class="card" style="padding:16px">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div>
+              <ul class="list">
+                <li>📍 <strong>Address:</strong> 3808 Eastern Avenue, Davenport, IA 52807</li>
+                <li>📞 <strong>Phone:</strong> <a href="tel:+15632712695">563‑271‑2695</a></li>
+                <li>✉️ <strong>Email:</strong> <a href="mailto:ZachAndersonDetailingLLC@gmail.com">ZachAndersonDetailingLLC@gmail.com</a></li>
+              </ul>
+              <div style="display:flex;gap:10px;margin-top:12px">
+                <a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/place/Zach+Anderson+Detailing+LLC/@41.5592208,-90.5516726,17z/data=!3m1!4b1!4m6!3m5!1s0x87e3b5b1d9ede55f:0xb4492c64de6bc3b1!8m2!3d41.5592208!4d-90.5516726!16s%2Fg%2F11md3b2nby?entry=ttu">📍 Get Directions</a>
+              </div>
+            </div>
+            <div>
+              <ul class="list">
+                <li><strong>Mon–Fri:</strong> 8:00am – 5:00pm</li>
+                <li><strong>Sat:</strong> Appointment ONLY</li>
+                <li><strong>Sun:</strong> Appointment ONLY</li>
+              </ul>
+              <small style="color:var(--muted)">Hours may vary around holidays and during winter storage season.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact">
+      <div class="container">
+        <h3>Book Now</h3>
+        <p class="lead">Call, text, or send a message. We’ll confirm your appointment and quote.</p>
+        <div class="contact-grid">
+          <div class="card" style="padding:16px">
+            <h4>Text or Email</h4>
+            <p class="lead" style="margin:0 0 10px">Send photos for the fastest quote.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn" href="sms:+15632712695">💬 Text 563‑271‑2695</a>
+              <a class="btn secondary" href="mailto:ZachAndersonDetailingLLC@gmail.com">✉️ Email Us</a>
+            </div>
+            <hr style="border:none;border-top:1px solid rgba(255,255,255,.1);margin:16px 0" />
+            <form id="contactForm">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+                <input aria-label="Your name" required placeholder="Your name" style="padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#0f0f15;color:#fff" />
+                <input aria-label="Phone" placeholder="Phone" style="padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#0f0f15;color:#fff" />
+                <input aria-label="Email" type="email" placeholder="Email" style="padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#0f0f15;color:#fff" />
+                <input aria-label="Vehicle" placeholder="Vehicle (year/make/model)" style="padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#0f0f15;color:#fff" />
+                <select aria-label="Service" style="padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#0f0f15;color:#fff">
+                  <option>Showroom Detail</option>
+                  <option>Ceramic/Graphene Coating</option>
+                  <option>Paint Correction</option>
+                  <option>Interior Refresh</option>
+                  <option>Other</option>
+                </select>
+                <textarea aria-label="Message" placeholder="Message" rows="4" style="grid-column:1/-1;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#0f0f15;color:#fff"></textarea>
+              </div>
+              <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+                <button type="submit" class="btn">Request Quote</button>
+                <a class="btn secondary" href="tel:+15632712695">Or Call Now</a>
+              </div>
+            </form>
+          </div>
+          <div class="card" style="padding:16px">
+            <h4>Why Choose Us</h4>
+            <ul class="list">
+              <li>🧽 Meticulous inside & out</li>
+              <li>🔒 Coating & correction pros</li>
+              <li>🏍️ Bike & marine specialists</li>
+              <li>🤝 Friendly, local, insured</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
+      <div>© <span id="year">2025</span> Zach Anderson Detailing LLC • Davenport, IA</div>
+      <div><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <!-- JSON‑LD LocalBusiness (clean + valid) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutomotiveBusiness",
+    "name": "Zach Anderson Detailing LLC",
+    "telephone": "+1-563-271-2695",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3808 Eastern Avenue",
+      "addressLocality": "Davenport",
+      "addressRegion": "IA",
+      "postalCode": "52807",
+      "addressCountry": "US"
+    },
+    "areaServed": "Quad Cities",
+    "url": "https://zachandersondetailingllc.tiiny.site",
+    "geo": {"@type": "GeoCoordinates", "latitude": 41.5592208, "longitude": -90.5516726},
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00"}
+    ],
+    "sameAs": [
+      "https://www.google.com/maps/place/Zach+Anderson+Detailing+LLC/@41.5592208,-90.5516726,17z/data=!3m1!4b1!4m6!3m5!1s0x87e3b5b1d9ede55f:0xb4492c64de6bc3b1!8m2!3d41.5592208!4d-90.5516726!16s%2Fg%2F11md3b2nby"
+    ],
+    "additionalProperty": [{"@type":"PropertyValue","name":"By appointment on weekends","value":"true"}]
+  }
+  </script>
+
+  <script>
+    // Mobile menu toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileToggle?.addEventListener('click',()=>{
+      const showing = navLinks.style.display === 'flex';
+      navLinks.style.display = showing ? 'none' : 'flex';
+      navLinks.style.flexDirection = 'column';
+      navLinks.style.gap = '10px';
+      mobileToggle.setAttribute('aria-expanded', (!showing).toString());
+    });
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id = a.getAttribute('href');
+        if(id && id.length>1){
+          e.preventDefault();
+          document.querySelector(id)?.scrollIntoView({behavior:'smooth'});
+        }
+      });
+    });
+
+    // Show/Hide full prices
+    const morePrices = document.getElementById('morePrices');
+    const fullPrices = document.getElementById('fullPrices');
+    morePrices?.addEventListener('click',()=>{
+      const isOpen = fullPrices.style.display === 'block';
+      fullPrices.style.display = isOpen ? 'none' : 'block';
+      morePrices.textContent = isOpen ? 'BUILD YOUR OWN DETAIL' : 'Hide BYOD';
+    });
+
+    // Simple form handler (no backend yet)
+    function toast(msg){
+      const t = document.createElement('div');
+      t.textContent = msg;
+      Object.assign(t.style,{position:'fixed',bottom:'18px',left:'50%',transform:'translateX(-50%)',background:'rgba(20,20,30,.95)',color:'#fff',padding:'10px 14px',border:'1px solid rgba(255,255,255,.2)',borderRadius:'12px',zIndex:9999});
+      document.body.appendChild(t); setTimeout(()=>t.remove(),2600);
+    }
+    document.getElementById('contactForm')?.addEventListener('submit',e=>{e.preventDefault();toast('Thanks! We\'ll text or email you shortly.');});
+
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
